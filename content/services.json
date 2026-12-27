@@ -1,0 +1,136 @@
+{
+  "services": [
+    {
+      "id": "website-design",
+      "group": "Design and build",
+      "title": "Website Design",
+      "plain": "How your website looks and what a customer sees first. I plan each page so people quickly understand what you offer and how to reach you, on a phone as well as a laptop.",
+      "includes": [
+        "Custom website layouts",
+        "Responsive website design",
+        "Business websites",
+        "Landing pages",
+        "WordPress websites",
+        "Elementor websites",
+        "E-commerce website design"
+      ]
+    },
+    {
+      "id": "website-ui-ux",
+      "group": "Design and build",
+      "title": "Website UI/UX",
+      "plain": "How easy your website is to use. I map out what visitors look for and arrange pages, menus and buttons so they can find it without guessing.",
+      "includes": [
+        "Website information architecture",
+        "Page structure and wireframes",
+        "User flows",
+        "Visual hierarchy",
+        "Usability",
+        "Responsive website experiences",
+        "Website interaction design"
+      ]
+    },
+    {
+      "id": "front-end",
+      "group": "Design and build",
+      "title": "Front-End Development",
+      "plain": "Turning a design into a real, working website: the part your customers see, tap and scroll. It is built to behave well across phones, tablets and computers.",
+      "includes": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive implementation",
+        "Custom website sections",
+        "Interactive elements",
+        "Cross-device testing",
+        "Front-end performance improvements"
+      ]
+    },
+    {
+      "id": "back-end",
+      "group": "Design and build",
+      "title": "Back-End Development",
+      "plain": "The work behind the screen. It makes sure an enquiry form reaches you, information is stored properly, and your website connects with the other tools you use.",
+      "includes": [
+        "Website functionality",
+        "Form handling",
+        "Integrations",
+        "Database or API integrations where a project needs them"
+      ]
+    },
+    {
+      "id": "wordpress-woocommerce",
+      "group": "Design and build",
+      "title": "WordPress & WooCommerce",
+      "plain": "A website you can update yourself, or an online shop for your products. Customers can browse your catalogue and ask about an item on WhatsApp.",
+      "includes": [
+        "WordPress website development",
+        "Elementor-based implementation",
+        "WooCommerce setup",
+        "Product and category pages",
+        "Product catalogue management",
+        "Enquiry-focused e-commerce experiences",
+        "WhatsApp-assisted shopping flows"
+      ]
+    },
+    {
+      "id": "seo",
+      "group": "Get found",
+      "title": "SEO & Website Visibility",
+      "plain": "Helping Google read and understand your website, then checking how people find it. No one can honestly guarantee a ranking, so I focus on sound foundations and clear reporting.",
+      "includes": [
+        "On-page SEO implementation",
+        "Technical SEO fundamentals",
+        "Search-friendly website structure",
+        "Google Search Console setup",
+        "Google Analytics integration",
+        "Website indexing checks",
+        "Website performance monitoring"
+      ]
+    },
+    {
+      "id": "google-business-profile",
+      "group": "Get found",
+      "title": "Google Business Profile Management",
+      "plain": "The listing people see on Google Search and Maps, with your timings, photos, phone number and reviews. I keep it accurate, complete and active.",
+      "includes": [
+        "Profile setup and optimisation",
+        "Business information management",
+        "Business category selection",
+        "Photos and updates",
+        "Review-response assistance",
+        "Local visibility monitoring",
+        "Performance insights"
+      ]
+    },
+    {
+      "id": "social-media",
+      "group": "Get found",
+      "title": "Social Media Management",
+      "plain": "Keeping your business pages active and consistent, so someone who finds you on Instagram gets the same impression as someone on your website.",
+      "includes": [
+        "Social account management",
+        "Profile optimisation",
+        "Content planning",
+        "Post coordination",
+        "Brand consistency",
+        "Campaign coordination",
+        "Digital presence management"
+      ]
+    },
+    {
+      "id": "project-management",
+      "group": "Keep it moving",
+      "title": "Project Management",
+      "plain": "One person who keeps track of what is needed, what is done and what comes next, so your website moves forward without you having to chase it.",
+      "includes": [
+        "Requirement gathering",
+        "Task planning",
+        "Project coordination",
+        "Client communication",
+        "Progress tracking",
+        "Website delivery coordination"
+      ]
+    }
+  ]
+}
