@@ -1,0 +1,49 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
+/* Very large monitors: everything grows together instead of sitting small in the middle. */
+@media (min-width: 2000px) { html { font-size: clamp(16px, min(0.83vw, 1.6vh), 30px); } }
+html.lenis { scroll-behavior: auto; }
+html.menu-open { overflow: hidden; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 1.0625rem/1.55 var(--font); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+main:focus { outline: none; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+p { text-wrap: pretty; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.wrap { width: 100%; max-width: 1600px; margin-inline: auto; padding-inline: var(--gutter); }
+.title { font: 550 clamp(2.5rem, 5.6vw, 5.4rem)/1 var(--font); letter-spacing: -0.042em; text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 26px; border: 1.5px solid var(--ink); border-radius: 999px; background: none; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; transition: background-color 0.15s, color 0.15s, border-color 0.15s; }
+.button:hover { background: var(--ink); color: #fff; }
+/* Outlined buttons are small pieces of the same glass. */
+.button:not(.button--primary) { border-color: color-mix(in srgb, currentColor 34%, transparent); background: rgb(255 255 255 / 0.16); backdrop-filter: blur(8px) saturate(1.4); box-shadow: inset 1px 1.5px 1.5px -0.5px rgb(255 255 255 / 0.7), inset -1px -1.5px 2px -1px rgb(255 255 255 / 0.35); }
+.button:not(.button--primary):hover { border-color: var(--ink); background: var(--ink); }
+.button--primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.button--primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+.button--small { min-height: 44px; padding: 9px 18px; }
+.link { display: inline-block; padding: 8px 0; border: 0; background: none; color: var(--accent-dark); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+.link:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 12px; top: -80px; z-index: 100; padding: 12px 18px; background: var(--ink); color: #fff; }
+.skip:focus { top: 12px; }
+/* Neighbouring sections never share a colour: page heads are deep, then light tones take turns, then the dark footer. */
+.page-head { background: var(--deep); color: #fff; --focus: #fff; }
+.page-title { display: grid; grid-template-columns: 8fr 4fr; gap: 24px clamp(32px, 6vw, 110px); align-items: end; padding-block: clamp(128px, 13vw, 190px) clamp(40px, 5vw, 76px); }
+.page-title h1 { font: 650 clamp(2.9rem, 9.4vw, 10rem)/0.93 var(--font); letter-spacing: -0.055em; }
+.page-title__intro { font-size: 1.15rem; padding-bottom: 0.5em; }
+@media (max-width: 860px) { .page-title { grid-template-columns: minmax(0, 1fr); } }
+
+/* Moving between pages: the old page sinks back, the new one is drawn up over it. */
+::view-transition-group(root) { animation-duration: 0.55s; }
+::view-transition-old(root) { animation: page-out 0.55s cubic-bezier(0.6, 0, 0.1, 1) both; }
+::view-transition-new(root) { animation: page-in 0.55s cubic-bezier(0.6, 0, 0.1, 1) both; mix-blend-mode: normal; }
+::view-transition-group(project-picture) { animation-duration: 0.6s; animation-timing-function: cubic-bezier(0.6, 0, 0.1, 1); z-index: 2; }
+@keyframes page-out { to { transform: translateY(-9vh); filter: brightness(0.7); } }
+@keyframes page-in { from { clip-path: inset(100% 0 0); } to { clip-path: inset(0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

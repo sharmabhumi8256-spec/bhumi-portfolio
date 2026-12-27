@@ -1,0 +1,28 @@
+.footer { position: relative; background: #151d19; color: #fff; --focus: #fff; }
+.footer .button--primary { background: #fff; border-color: #fff; color: var(--ink); }
+.footer .button--primary:hover { background: var(--mist); border-color: var(--mist); }
+.footer .button:not(.button--primary):hover { background: #fff; border-color: #fff; color: var(--ink); }
+
+.invite { position: relative; display: grid; align-items: center; padding: clamp(72px, 8vw, 130px) var(--edge); overflow: clip; view-timeline: --invite block; }
+.invite__reel { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: clamp(12px, 1.4vw, 22px); }
+.invite__reel::after { content: ''; position: absolute; inset: 0; background: linear-gradient(#151d19, transparent 26% 70%, #151d19); }
+.invite__reel div { display: flex; gap: clamp(12px, 1.4vw, 22px); width: max-content; translate: -16vw 0; animation: reel linear both; animation-timeline: --invite; }
+.invite__reel div:last-child { animation-direction: reverse; }
+.invite__reel img { display: block; width: clamp(230px, 27vw, 480px); height: auto; border-radius: 12px; }
+@keyframes reel { from { translate: 0 0; } to { translate: -42vw 0; } }
+.invite__pane { --glass: rgb(18 27 22 / 0.5); --glass-solid: #1c2823; --rim: rgb(255 255 255 / 0.22); position: relative; z-index: 1; width: min(100%, 1180px); margin-inline: auto; padding: clamp(36px, 6vw, 92px) clamp(22px, 5vw, 80px); border-radius: clamp(28px, 4vw, 64px); text-align: center; }
+.invite h2 { margin-bottom: 0.55em; font: 650 clamp(2.3rem, 6vw, 6.3rem)/0.96 var(--font); letter-spacing: -0.052em; }
+.invite .actions { justify-content: center; }
+
+/* The base is its own green, so it stands apart from the reel above and from every page. */
+.footer__bottom { background: var(--accent-dark); }
+.footer__base { padding-block: clamp(36px, 4vw, 64px) 28px; }
+.footer__row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 64px; }
+.footer__row ul { display: flex; flex-wrap: wrap; gap: 2px clamp(18px, 2.4vw, 36px); }
+.footer__row a { display: inline-block; padding: 6px 0; text-decoration: none; }
+.footer__row a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.footer__row p, .footer__legal { color: #dfe8e1; }
+.footer__name { margin: 0.32em 0 0.2em -0.05em; font: 640 min(14.1vw, 226px)/0.86 var(--font); letter-spacing: -0.065em; white-space: nowrap; background: linear-gradient(#f1f6f2, #86a493); background-clip: text; -webkit-background-clip: text; color: transparent; padding-bottom: 0.12em; }
+.footer__legal { font-size: 0.96rem; }
+@media (max-width: 760px) { .invite__pane { text-align: left; } .invite .actions { justify-content: flex-start; } .footer__name { font-size: 13.7vw; } }
+@media (prefers-reduced-motion: reduce) { .invite__reel div { translate: -16vw 0; } }

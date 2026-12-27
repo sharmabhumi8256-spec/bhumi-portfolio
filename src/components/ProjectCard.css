@@ -1,0 +1,18 @@
+.shot { position: relative; aspect-ratio: 16 / 10; }
+.shot .media { position: absolute; }
+.shot .media:first-child { inset: 0; border-radius: clamp(8px, 1vw, 14px); }
+.shot .media--mobile { right: 5%; bottom: -7%; width: 19%; }
+.media { overflow: hidden; background: #dde3dd; }
+.media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
+.media--mobile { aspect-ratio: 400 / 820; border: clamp(3px, 0.45vw, 6px) solid #0d1210; border-radius: clamp(12px, 1.7vw, 26px); box-shadow: 0 30px 60px -16px rgb(0 0 0 / 0.6); }
+.tilt { --tx: 0; --ty: 0; perspective: 1400px; }
+.tilt .shot { transform: rotateX(calc(var(--ty) * -3.5deg)) rotateY(calc(var(--tx) * 4.5deg)); transform-style: flat; transition: transform 0.35s ease-out; }
+.tilt .shot .media { transition: translate 0.35s ease-out; translate: calc(var(--tx) * -9px) calc(var(--ty) * -7px); }
+.tilt .shot .media--mobile { translate: calc(var(--tx) * -24px) calc(var(--ty) * -18px); }
+.card .shot { box-shadow: 0 50px 110px -30px color-mix(in srgb, var(--c, #7d8f85) 70%, transparent); border-radius: clamp(8px, 1vw, 14px); transition: box-shadow 0.4s; }
+.card:hover .shot { box-shadow: 0 50px 130px -14px var(--c, #7d8f85); }
+.card h2, .card p { position: relative; }
+.card h2 { margin: 34px 0 8px; font: 560 clamp(1.8rem, 3.3vw, 3.5rem)/1 var(--font); font-stretch: 112%; letter-spacing: -0.042em; }
+.card h2 a { text-decoration: none; }
+.card h2 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.card p { max-width: 30rem; color: var(--muted); font-size: 1.12rem; }

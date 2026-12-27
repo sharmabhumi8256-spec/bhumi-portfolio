@@ -1,0 +1,19 @@
+/* Change the look of the whole site here. */
+:root {
+  --ink: #17201c;
+  --ground: #e6ebe5;   /* daylight on the wall */
+  --deep: #22302a;     /* the room with the lights down */
+  --mist: #cddad0;
+  --paper: #ffffff;
+  --line: #cbd5cd;
+  --muted: #55625b;
+  --accent: #557565;   /* soft sage: buttons and links */
+  --accent-dark: #3f5a4c;
+  --focus: var(--accent);
+
+  --font: 'Mona Sans Variable', 'Mona Sans', 'Helvetica Neue', Arial, sans-serif;
+
+  --gutter: clamp(20px, 4.2vw, 68px);
+  --edge: max(var(--gutter), calc((100vw - 100rem) / 2 + var(--gutter)));
+  --space: clamp(80px, 10vw, 160px);
+}

@@ -1,0 +1,32 @@
+/* A pill of liquid glass that floats over every page. */
+.header { --glass: rgb(244 248 244 / 0.62); --glass-solid: #f4f8f4; position: fixed; inset: 12px max(12px, calc(var(--edge) - 26px)) auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 7px 7px 7px 26px; border-radius: 999px; transition: color 0.4s; }
+/* Named only while pages change: a named element would hide the page behind it from the glass. */
+html.changing .header { view-transition-name: header; }
+.header .glass__sheet { transition: background-color 0.4s; }
+.header[data-tone='dark'][data-open='false'], html[data-room='dark'] .header[data-open='false'] { --glass: rgb(20 30 25 / 0.6); --glass-solid: #1c2823; --rim: rgb(255 255 255 / 0.2); --focus: #fff; color: #fff; }
+html[data-room='dark'] .header[data-open='false'] { --glass: rgb(20 26 22 / 0.34); }
+html[data-room='light'] .header[data-open='false'] { --glass: rgb(244 248 244 / 0.42); }
+.header:is([data-tone='dark'], html[data-room='dark'] *)[data-open='false'] .button--primary { background: #fff; border-color: #fff; color: var(--ink); }
+.header a { text-decoration: none; }
+.header__name { white-space: nowrap; padding: 10px 0; font-weight: 650; font-size: 1.125rem; letter-spacing: -0.02em; }
+.header__nav, .header__nav ul { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 34px); }
+.header__nav li a { display: block; padding: 11px 0; }
+.header__nav li a:hover, .header__nav li a[aria-current] { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 6px; }
+.header__toggle, .header .header__quick { display: none; }
+.header__name { margin-right: auto; }
+@media (max-width: 860px) {
+  .header { padding: 5px 14px 5px 20px; }
+  .header__toggle { display: block; min-width: 60px; min-height: 48px; padding: 0; border: 0; background: none; font-weight: 600; text-align: right; z-index: 1; }
+  .header__name { z-index: 1; }
+  .header { gap: 10px; }
+  .header[data-open='false'] .header__quick { display: inline-flex; }
+  .header__nav { position: fixed; inset: 0; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 32px; padding: 80px var(--gutter) 40px; background: var(--paper); visibility: hidden; opacity: 0; transition: opacity 0.2s, visibility 0s 0.2s; overflow-y: auto; }
+  .header[data-open='true'] .glass { visibility: hidden; }
+  .header[data-open='true'] .header__nav { visibility: visible; opacity: 1; transition-delay: 0s; }
+  .header__nav ul { flex-direction: column; align-items: flex-start; gap: 0; width: 100%; }
+  .header__nav li { width: 100%; border-top: 1px solid var(--line); }
+  .header__nav li a { padding: 14px 0; font: 550 2.1rem/1.1 var(--font); letter-spacing: -0.035em; }
+  .header__nav .button { width: 100%; }
+}
+@media (max-width: 400px) { .header .header__quick { padding-inline: 12px; } .header__toggle { min-width: 46px; } .header__name { font-size: 1.05rem; } }
+@media (max-width: 350px) { .header { padding-inline: 16px 10px; gap: 6px; } .header .header__quick { padding-inline: 10px; font-size: 0.9rem; } .header__name { font-size: 0.95rem; } }

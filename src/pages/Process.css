@@ -1,0 +1,31 @@
+.journey { height: 560vh; }
+.journey__pin { position: sticky; top: 0; display: grid; grid-template-columns: 7fr 5fr; gap: clamp(24px, 4vw, 72px); align-items: center; height: 100vh; height: 100svh; padding-top: 84px; padding-bottom: 20px; }
+.journey__model { height: 100%; min-height: 0; }
+.journey li { border-top: 1px solid var(--line); }
+.journey li:last-child { border-bottom: 1px solid var(--line); }
+.journey h2 { margin: 0; }
+.journey h2 button { display: block; width: 100%; padding: clamp(7px, 1.35svh, 14px) 0; border: 0; background: none; color: var(--muted); font: 550 clamp(1.15rem, min(1.9vw, 3.1svh), 1.75rem)/1.15 var(--font); letter-spacing: -0.032em; text-align: left; transform-origin: 0 50%; transition: color 0.45s; }
+.journey h2 button:hover, .journey li[data-on='true'] button { color: var(--ink); }
+.journey li > div { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.6s cubic-bezier(0.3, 0, 0.1, 1), opacity 0.45s; }
+.journey li > div p { overflow: hidden; max-width: 31rem; font-size: 1.12rem; }
+.journey li { transition: box-shadow 0.45s; }
+.journey li[data-on='true'] { box-shadow: 0 -2px 0 var(--ink); }
+.journey li[data-on='true'] > div { grid-template-rows: 1fr; opacity: 1; }
+.journey li[data-on='true'] > div::after { content: ''; height: clamp(8px, 1.8svh, 18px); }
+@media (max-width: 860px) {
+  .journey__pin { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 8px; }
+  .journey li > div p { font-size: 1.02rem; }
+}
+@media (max-height: 520px) and (min-aspect-ratio: 95/100) {
+  .journey__pin { grid-template-columns: 1fr 1fr; grid-template-rows: 100%; gap: 24px; padding-top: 62px; padding-bottom: 8px; }
+  .journey h2 button { padding: 4px 0; font-size: 1rem; }
+  .journey li > div p { font-size: 0.92rem; line-height: 1.35; }
+}
+/* Without scripts or movement: the finished website, and every stage written out. */
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .journey { height: auto; padding-bottom: var(--space); }
+  .journey__pin { position: static; height: auto; min-height: 0; }
+  .journey__model { height: 60vw; max-height: 560px; }
+  .journey li > div { grid-template-rows: 1fr; opacity: 1; padding-bottom: 16px; }
+  .journey h2 button { color: var(--ink); }
+}

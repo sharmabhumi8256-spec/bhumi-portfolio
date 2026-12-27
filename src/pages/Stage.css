@@ -1,0 +1,108 @@
+/* The home page room. data-live="true" is the 3D version; without it the same content is a plain gallery. */
+.stage { position: relative; }
+.stage__track { position: absolute; inset: 0; }
+.stage__view { position: sticky; top: 0; height: 100vh; height: 100lvh; overflow: hidden; background: var(--ground); animation: arrive 0.9s both; }
+@keyframes arrive { from { opacity: 0; } }
+.stage__view canvas { display: block; width: 100%; height: 100%; }
+.stage__hit { position: absolute; left: 0; top: 0; z-index: 2; }
+.stage__hit a { position: absolute; inset: 0; }
+
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 620px; max-height: 1180px; overflow: clip; display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); grid-template-rows: 100%; gap: clamp(24px, 3vw, 56px); padding-inline: var(--edge); }
+.stage[data-live='true'] .hero { position: sticky; top: 0; z-index: 1; min-height: 0; max-height: none; pointer-events: none; }
+.stage[data-live='true'] .hero :is(a, button) { pointer-events: auto; }
+.hero__text { position: relative; z-index: 2; align-self: center; padding-top: 64px; }
+.hero__title { font: 560 clamp(2.5rem, min(4.9vw, 8.4svh), 5.6rem)/1.02 var(--font); font-stretch: 106%; letter-spacing: -0.046em; text-wrap: balance; }
+.hero__title span { display: block; }
+/* Arrival: words first, then Bhumi, then the websites take their places on the wall. */
+.hero__text > * { animation: rise 1s cubic-bezier(0.16, 1, 0.3, 1) backwards; }
+.hero__text > :nth-child(2) { animation-delay: 0.12s; }
+.hero__text > :nth-child(3) { animation-delay: 0.2s; }
+.hero__text > :nth-child(4) { animation-delay: 0.28s; }
+.hero__portrait img { animation: rise 1.25s 0.1s cubic-bezier(0.16, 1, 0.3, 1) backwards; --rise: 9%; }
+@keyframes rise { from { translate: 0 var(--rise, 34px); opacity: 0; } }
+.hero__support { margin: 1.2em 0 1.5em; font-size: clamp(1.08rem, 1.35vw, 1.3rem); }
+.hero__facts { margin-top: 2.4em; font-size: 0.97rem; color: var(--muted); }
+.referral { display: inline-block; margin-bottom: 1.4em; padding: 9px 14px; background: #fff; border-radius: 8px; font-weight: 500; }
+.referral a { color: var(--accent); }
+.hero__portrait { position: relative; z-index: 1; align-self: end; justify-self: center; height: min(86%, 47vw); }
+.hero__portrait img { display: block; height: 100%; width: auto; margin-bottom: -2px; }
+/* Still version of the wall behind her */
+.stage[data-still='false'] .hero__wall { visibility: hidden; }
+@media (scripting: none) { .stage[data-still='false'] .hero__wall { visibility: visible; } }
+.hero__wall { position: absolute; right: -7vw; top: 15%; width: 56vw; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4vw; perspective: 1400px; }
+.hero__wall img { display: block; width: 100%; height: auto; border-radius: 6px; transform: rotateY(-9deg); }
+.hero__wall img:nth-child(3n + 2) { translate: 0 -22%; }
+
+.steps { position: relative; z-index: 2; }
+.steps__title { font: 560 clamp(2.4rem, 5vw, 5rem)/1 var(--font); letter-spacing: -0.045em; }
+.step h3 { font: 560 clamp(2.3rem, 4.9vw, 5.6rem)/0.98 var(--font); font-stretch: 112%; letter-spacing: -0.045em; text-wrap: balance; }
+.step p { font-size: clamp(1.08rem, 1.3vw, 1.28rem); line-height: 1.5; }
+.step .step__close { font: 560 clamp(2.1rem, 4vw, 4.4rem)/1.04 var(--font); letter-spacing: -0.042em; text-wrap: balance; }
+
+.stage[data-live='true'] { background: var(--ground); }
+.stage[data-live='true'] .steps { pointer-events: none; padding-bottom: 0; }
+.stage[data-live='true'] .steps__title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.stage[data-live='true'] .step { height: 135vh; height: 135svh; padding-inline: var(--edge); display: flex; }
+.stage[data-live='true'] .step[data-side='right'] { justify-content: flex-end; }
+.stage[data-live='true'] .step__text { position: sticky; top: 0; height: 100vh; height: 100svh; width: min(35vw, 580px); display: flex; flex-direction: column; justify-content: center; color: #fff; }
+.stage[data-live='true'] .step__panel { --glass: rgb(16 18 16 / 0.3); --glass-solid: #1c2823; --rim: rgb(255 255 255 / 0.16); position: relative; z-index: 0; display: grid; gap: 18px; margin-left: -26px; padding: clamp(26px, 2.6vw, 44px); border-radius: clamp(26px, 2.6vw, 42px); opacity: 0; }
+.stage[data-live='true'] .step--end .step__panel { padding-inline: 26px; }
+.stage[data-live='true'] .step p { color: #dfe6e0; }
+.stage[data-live='true'] .step .button { border-color: rgb(255 255 255 / 0.55); color: #fff; }
+.stage[data-live='true'] .step .button:hover { background: #fff; border-color: #fff; color: var(--ink); }
+.stage[data-live='true'] .step .link { margin-left: 10px; color: #fff; }
+.stage[data-live='true'] .step[data-on='true'] :is(a), .stage[data-live='true'] .step--end a { pointer-events: auto; }
+.stage[data-live='true'] .step :focus-visible { outline-color: #fff; }
+.stage[data-live='true'] .step:focus-within .step__panel { opacity: 1 !important; }
+.stage[data-live='true'] .step--end .step__text, .stage[data-live='true'] .step--end .step__close { color: var(--ink); }
+.stage[data-live='true'] .step--end .button { border-color: var(--ink); color: var(--ink); }
+.stage[data-live='true'] .step--end .button--primary { border-color: var(--accent); color: #fff; }
+
+.stage[data-live='false'] .steps { padding: var(--space) var(--edge); background: var(--paper); }
+.stage[data-live='false'] .steps ul { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(48px, 5vw, 84px) clamp(20px, 2.4vw, 40px); margin-top: 40px; }
+.stage[data-live='false'] .step:first-child { grid-column: 1 / -1; }
+.stage[data-live='false'] .step:first-child .shot { aspect-ratio: 16 / 9; }
+.stage[data-live='false'] .step__panel { display: grid; gap: 12px; }
+.stage[data-live='false'] .step h3 { font-size: clamp(1.6rem, 2.6vw, 2.5rem); }
+.stage[data-live='false'] .step .link { margin-left: 10px; }
+.stage[data-live='false'] .step--end { grid-column: 1 / -1; padding-top: 24px; }
+
+@media (max-aspect-ratio: 95/100) {
+  /* Phones: the words stay compact so Bhumi is always in the first screen, whatever the phone's height. */
+  .hero, .stage[data-live='true'] .hero { display: flex; flex-direction: column; gap: 0; height: 100svh; min-height: 520px; max-height: none; overflow: clip; }
+  .hero__text { flex: none; align-self: stretch; padding-top: 86px; }
+  .hero__title { font-size: clamp(1.6rem, min(9vw, 4.7svh), 4.4rem); }
+  .hero__support { margin: 0.7em 0 0.95em; font-size: clamp(0.98rem, 2.1svh, 1.3rem); line-height: 1.4; }
+  .hero .actions { flex-wrap: nowrap; gap: 8px; }
+  .hero .actions .button { min-height: 48px; padding: 10px clamp(12px, 4.2vw, 26px); font-size: clamp(0.9rem, 3.9vw, 1.0625rem); white-space: nowrap; }
+  .hero__facts { display: none; }
+  .hero__portrait { flex: 1 1 0; min-height: 0; width: 100%; height: auto; margin-top: 14px; }
+  .hero__portrait img { position: absolute; left: 50%; top: 0; height: max(100%, 92vw); margin: 0; transform: translateX(-50%); }
+  .hero__wall { top: auto; bottom: 4vw; right: -14vw; width: 128vw; }
+  .stage[data-live='true'] .step, .stage[data-live='true'] .step[data-side='right'] { justify-content: flex-start; }
+  .stage[data-live='true'] .step__panel { margin-left: 0; margin-inline: -8px; padding: 20px 20px 24px; gap: 12px; }
+  .stage[data-live='true'] .step__text { width: 100%; max-width: 34rem; justify-content: flex-start; padding-top: calc(40svh + 29.5vw + 14px); }
+  .stage .step .link.link { margin-left: 0; }
+  .stage[data-live='true'] .step h3 { font-size: clamp(2.2rem, 9.6vw, 4rem); }
+  .stage[data-live='false'] .steps ul { grid-template-columns: minmax(0, 1fr); }
+}
+/* Short, wide windows: keep the words clear of the header. */
+@media (max-height: 640px) { .hero__facts { display: none; } }
+@media (max-width: 350px) { .hero .actions .button { padding-inline: 10px; font-size: 0.8rem; } }
+/* Phones held sideways: very little height, so everything tightens and stays clear of the menu. */
+@media (max-height: 520px) and (min-aspect-ratio: 95/100) {
+  .hero { min-height: 0; }
+  .hero__text { padding-top: 58px; }
+  .hero__title { font-size: clamp(1.35rem, min(4.4vw, 8.4svh), 2.4rem); }
+  .hero__support { margin: 0.6em 0 0.8em; font-size: 0.95rem; line-height: 1.35; }
+  .hero .actions { flex-wrap: nowrap; gap: 8px; }
+  .hero .actions .button { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; white-space: nowrap; }
+  .hero__portrait { height: 80%; }
+  .stage[data-live='true'] .step__text { padding-top: 58px; width: 42vw; }
+  .stage[data-live='true'] .step__panel { gap: 8px; margin-left: -8px; padding: 16px 18px; border-radius: 22px; }
+  .stage[data-live='true'] .step h3, .stage .step .step__close { font-size: clamp(1.3rem, 7.4svh, 2rem); }
+  .stage[data-live='true'] .step p:not(.step__close) { font-size: 0.95rem; line-height: 1.35; }
+  .stage[data-live='true'] .step .actions { gap: 4px 12px; }
+  .stage[data-live='true'] .step .button { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
+  .stage[data-live='true'] .step .link { margin-left: 0; font-size: 0.92rem; }
+}
