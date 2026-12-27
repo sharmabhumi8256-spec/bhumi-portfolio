@@ -1,0 +1,252 @@
+{
+  "projects": [
+    {
+      "title": "Autumn Ads",
+      "show": true,
+      "picture": "/pictures/autumn-ads.webp",
+      "line": "A creative agency website that travels through the seasons as you scroll.",
+      "description": "Autumn Ads is a creative and marketing agency in Vadodara. Its website is one long scene: the same mountain lake moves from spring to autumn to winter while the agency tells its story, and the navigation changes colour with each season.",
+      "features": [
+        "An opening screen where the visitor chooses to enter with sound",
+        "Scroll-led scenes for each season, with drifting petals, leaves and snow",
+        "A navigation bar that folds into a small pill and takes the colour of the season",
+        "Pages for the agency, its services, its way of working and its portfolio"
+      ],
+      "website": "https://autumnads.in/",
+      "morePictures": [
+        "/pictures/autumn-ads-2.webp",
+        "/pictures/autumn-ads-3.webp",
+        "/pictures/autumn-ads-4.webp"
+      ],
+      "phonePicture": "",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#b5653a",
+      "address": "autumn-ads"
+    },
+    {
+      "title": "Autumn Skills",
+      "show": true,
+      "picture": "/pictures/autumn-skills.webp",
+      "line": "Four creative courses, each with a look of its own, on one dark and glowing website.",
+      "description": "Autumn Skills is an offline institute that teaches content creation, video editing, graphic design and AI. The website lets each course look like the tool it teaches, and keeps enrolling one click away on every screen.",
+      "features": [
+        "Course cards styled as a video player, an editing timeline, a design app and an AI window",
+        "A section that shows what students make during the courses",
+        "Enrol buttons that open the enquiry form from any part of the page",
+        "A phone layout that keeps the headline and both buttons on the first screen"
+      ],
+      "website": "https://autumnskills.com/",
+      "morePictures": [
+        "/pictures/autumn-skills-2.webp",
+        "/pictures/autumn-skills-3.webp"
+      ],
+      "phonePicture": "/pictures/autumn-skills-mobile.webp",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#c07a35",
+      "address": "autumn-skills"
+    },
+    {
+      "title": "The Select",
+      "show": true,
+      "picture": "/pictures/the-select.webp",
+      "line": "A material library for interiors, organised by family, finish and room.",
+      "description": "The Select is a showroom for laminates, louvers, veneers and boards in Vadodara. The website sorts a large catalogue the way architects and interior designers think: by material family, by finish and by the space it will be used in.",
+      "features": [
+        "Nine material families with their product groups",
+        "Signature collections for laminates, louvers and veneers",
+        "A guide that shows which materials suit each kind of room",
+        "Enquiry and showroom visit pages"
+      ],
+      "website": "https://theselect.co.in/",
+      "morePictures": [],
+      "phonePicture": "/pictures/the-select-mobile.webp",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#a5855c",
+      "address": "the-select"
+    },
+    {
+      "title": "Aesthetics Vibe",
+      "show": true,
+      "picture": "/pictures/aesthetics-vibe.webp",
+      "line": "A calm, editorial website for an aesthetics clinic in the United Kingdom.",
+      "description": "Aesthetics Vibe offers skin, beauty and wellness treatments in the UK. Soft photography and serif type set the mood, while treatments, prices and consultation booking stay easy to find.",
+      "features": [
+        "A treatment gallery with arched frames that visitors can drag through",
+        "A separate price list page",
+        "A consultation button in the first screen"
+      ],
+      "website": "https://aestheticsvibe.co.uk/",
+      "morePictures": [
+        "/pictures/aesthetics-vibe-3.webp"
+      ],
+      "phonePicture": "",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#a8826a",
+      "address": "aesthetics-vibe"
+    },
+    {
+      "title": "Photon International School",
+      "show": true,
+      "picture": "/pictures/photon-international.webp",
+      "line": "A school website that follows a child from nursery to Class XII.",
+      "description": "Photon International School is in Vadodara. The website introduces the school to parents stage by stage, and keeps admissions within reach on every page.",
+      "features": [
+        "A staircase of stages from kindergarten to senior secondary",
+        "A listen button that reads sections aloud, with speed control",
+        "An admission enquiry tab that stays on screen"
+      ],
+      "website": "https://photoninternationalschool.com/",
+      "morePictures": [
+        "/pictures/photon-international-2.webp",
+        "/pictures/photon-international-3.webp"
+      ],
+      "phonePicture": "",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#a06a78",
+      "address": "photon-international"
+    },
+    {
+      "title": "Krisha Sales Corporation",
+      "show": true,
+      "picture": "/pictures/krisha-sales.webp",
+      "line": "An iron and steel catalogue that ends in a WhatsApp quote.",
+      "description": "Krisha Sales Corporation supplies iron and steel from Vadodara. The website turns a long product range into clear categories, so a buyer can find the right section and ask for a price.",
+      "features": [
+        "Thirteen product categories with their own pages",
+        "A section for each industry the company supplies",
+        "Quote requests through WhatsApp"
+      ],
+      "website": "https://krishasalescorporation.com/",
+      "morePictures": [
+        "/pictures/krisha-sales-2.webp",
+        "/pictures/krisha-sales-3.webp"
+      ],
+      "phonePicture": "",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#8b8078",
+      "address": "krisha-sales"
+    },
+    {
+      "title": "Photon School",
+      "show": true,
+      "picture": "/pictures/photon-school.webp",
+      "line": "Focused schooling for Classes 9 to 12, explained clearly for parents.",
+      "description": "Photon School teaches Classes 9 to 12 under the Gujarat board in Vadodara. The website tells the story of the school, explains its academic paths and leads parents to admission.",
+      "features": [
+        "A timeline of the school since 2008",
+        "Three academic pathways shown side by side",
+        "A listen button that reads sections aloud, with speed control"
+      ],
+      "website": "https://photonschool.in/",
+      "morePictures": [
+        "/pictures/photon-school-2.webp"
+      ],
+      "phonePicture": "",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#96596a",
+      "address": "photon-school"
+    },
+    {
+      "title": "Wood Decor",
+      "show": true,
+      "picture": "/pictures/wood-decor.webp",
+      "line": "A Vadodara wood and hardware showroom, browsable from home.",
+      "description": "Wood Decor has sold wood, plywood and hardware in Vadodara since 1983. The website brings the showroom online by category and by room, and points visitors to the store or an enquiry.",
+      "features": [
+        "Nine product categories",
+        "A shop-by-space section for kitchens, doors, windows and bathrooms",
+        "Store directions, a store video and enquiry forms"
+      ],
+      "website": "https://wooddecorbaroda.in/",
+      "morePictures": [],
+      "phonePicture": "/pictures/wood-decor-mobile.webp",
+      "category": "Website Design & Development",
+      "ownBusiness": false,
+      "role": "",
+      "tools": [],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "",
+      "colour": "#9a6b45",
+      "address": "wood-decor"
+    },
+    {
+      "title": "Nandini Tours and Travels",
+      "show": true,
+      "picture": "/pictures/nandini-tours-google-profile.webp",
+      "line": "A Google Business Profile I manage for a travel agency in Vadodara.",
+      "description": "Nandini Tours and Travels is a travel agency in Vadodara. I manage its Google Business Profile, the page people see on Google Search and Maps when they look for the business.",
+      "features": [
+        "Business details, phone number and opening hours",
+        "Photos of the vehicles, inside and out",
+        "Location and directions on Google Maps",
+        "Customer reviews in one place"
+      ],
+      "website": "",
+      "morePictures": [],
+      "phonePicture": "",
+      "category": "Google Business Profile Management",
+      "ownBusiness": false,
+      "role": "Profile management",
+      "tools": [
+        "Google Business Profile"
+      ],
+      "results": [],
+      "finished": "",
+      "instagram": "",
+      "googleProfile": "https://share.google/BT1updk7qc3aSXSY3",
+      "colour": "#5f8296",
+      "address": "nandini-tours-and-travels"
+    }
+  ]
+}
