@@ -1,0 +1,115 @@
+# The edit form at https://app.pagescms.org reads this file. It decides which boxes you see.
+media:
+  input: content/pictures
+  output: /pictures
+  extensions: [jpg, jpeg, png, webp]
+  rename: safe
+  maxsize: 10MB
+
+content:
+  - name: settings
+    label: My details
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - { name: whatsapp, label: WhatsApp number, type: string, description: "Your ten digits. Every WhatsApp button on the website uses this number." }
+      - { name: email, label: Email, type: string, description: "Leave empty to hide it." }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: linkedin, label: LinkedIn link, type: string }
+      - { name: github, label: GitHub link, type: string }
+      - { name: availability, label: Availability, type: string, description: "Shown on the Contact page. Example: Taking on new projects" }
+      - { name: jobTitle, label: Job title, type: string }
+      - { name: location, label: Location, type: string }
+      - { name: greeting, label: Home page greeting, type: string }
+      - { name: headline, label: Home page headline, type: string }
+      - { name: support, label: Line under the headline, type: string }
+      - { name: skills, label: Skills line, type: string }
+      - { name: googleTitle, label: Title shown on Google, type: string }
+      - { name: googleDescription, label: Description shown on Google, type: text }
+      - { name: website, label: Your own domain, type: string, description: "Only if you bought one. Example: https://bhumisharma.in" }
+      - { name: searchConsole, label: Google Search Console code, type: string }
+      - { name: analytics, label: Google Analytics ID, type: string, description: "Starts with G-" }
+
+  - name: projects
+    label: My work
+    type: file
+    path: content/projects.json
+    format: json
+    fields:
+      - name: projects
+        label: Projects
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.title}" }
+        fields:
+          - { name: title, label: Name of the website, type: string, required: true }
+          - { name: show, label: Show on my website, type: boolean, default: true }
+          - { name: picture, label: Main picture, type: image, required: true, description: "A screenshot of the first screen, taken on a computer. It is cropped and made small for you." }
+          - { name: website, label: Website link, type: string }
+          - { name: line, label: One short sentence, type: string, description: "Shown on the Home and Work pages." }
+          - { name: description, label: About the project, type: text }
+          - { name: features, label: What the website has, type: string, list: true }
+          - { name: morePictures, label: More pictures, type: image, options: { multiple: true } }
+          - { name: phonePicture, label: Phone picture, type: image, description: "A screenshot taken on a phone." }
+          - name: category
+            label: Type of work
+            type: select
+            default: Website Design & Development
+            options:
+              values:
+                - Website Design & Development
+                - UI/UX & Website Experience
+                - E-commerce
+                - Google Business Profile Management
+                - Social Media Management
+                - SEO, Analytics & Search Console
+                - Other Digital Projects
+          - { name: ownBusiness, label: This is my own business, type: boolean, default: false }
+          - { name: role, label: My role, type: string }
+          - { name: tools, label: Tools I used, type: string, list: true }
+          - { name: results, label: Results I can prove, type: string, list: true }
+          - { name: finished, label: Finished in, type: string, description: "Example: December 2026" }
+          - { name: instagram, label: Instagram link, type: string }
+          - { name: googleProfile, label: Google Business Profile link, type: string }
+          - { name: colour, label: Light colour, type: string, description: "Leave empty and it is taken from the picture. Or type one like #b5653a" }
+          - { name: address, label: Page address, type: string, description: "Leave empty for new projects. Changing it breaks old links." }
+
+  - name: services
+    label: Services
+    type: file
+    path: content/services.json
+    format: json
+    fields:
+      - name: services
+        label: Services
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.title}" }
+        fields:
+          - { name: title, label: Service, type: string, required: true }
+          - name: group
+            label: Group
+            type: select
+            options:
+              values: [Design and build, Get found, Keep it moving]
+          - { name: plain, label: Explanation, type: text }
+          - { name: includes, label: What is included, type: string, list: true }
+          - { name: id, label: Short code, type: string, hidden: true }
+
+  - name: about
+    label: About me
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - { name: heading, label: Heading, type: string }
+      - { name: intro, label: Introduction, type: text }
+      - { name: lead, label: Large sentence, type: text }
+      - { name: body, label: Paragraphs, type: text, list: true }
+      - { name: belief, label: What I believe, type: text }
+      - { name: closing, label: Closing paragraphs, type: text, list: true }
+
+settings:
+  content:
+    merge: true

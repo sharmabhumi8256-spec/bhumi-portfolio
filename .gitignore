@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-preview
+.ssr
+*.local
+.env
+.DS_Store
+*.log
+public/images/projects
+src/generated
+*.tsbuildinfo
+.vercel
+tools/character/*.glb
