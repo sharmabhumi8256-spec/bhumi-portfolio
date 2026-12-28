@@ -106,3 +106,15 @@
   .stage[data-live='true'] .step .button { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
   .stage[data-live='true'] .step .link { margin-left: 0; font-size: 0.92rem; }
 }
+/* Autumn Ads credit */
+.stage .steps .step .step__credit { font-size: 0.875rem; line-height: 1.4; color: var(--muted); }
+.stage[data-live='true'] .steps .step .step__credit { font-size: 0.875rem; color: #b9c5bc; }
+.step__credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-aspect-ratio: 95/100) and (max-height: 740px) {
+  .stage[data-live='true'] .step__panel { gap: 8px; padding: 14px 18px 16px; }
+  .stage[data-live='true'] .step:not(.step--end) h3 { font-size: clamp(1.5rem, 7.4vw, 2.4rem); }
+  .stage[data-live='true'] .step p:not(.step__close) { font-size: 0.98rem; line-height: 1.4; }
+  .stage[data-live='true'] .steps .step .step__credit { font-size: 0.8rem; }
+  .stage[data-live='true'] .step:not(.step--end) .actions { gap: 4px 14px; }
+  .stage[data-live='true'] .step:not(.step--end) .button { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
+}
