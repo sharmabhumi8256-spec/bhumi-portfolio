@@ -87,6 +87,7 @@ export function Stage() {
                 {!live && <Link className="step__shot card" to={`work/${p.id}`} data-cursor="Open project" aria-label={`Explore project: ${p.title}`}><Shot project={p} /></Link>}
                 <h3>{p.title}</h3>
                 <p>{p.line}</p>
+                                {['autumn-ads', 'autumn-skills', 'the-select', 'aesthetics-vibe', 'photon-international', 'krisha-sales', 'photon-school', 'wood-decor'].includes(p.id) && <p className="step__credit">Developed as part of the <a href="https://autumnads.in/" target="_blank" rel="noopener noreferrer">Autumn Ads</a> team.</p>}
                 <div className="actions">
                   <Link className="button" to={`work/${p.id}`}>See the project</Link>
                   <ProjectLinks project={{ ...p, instagramUrl: '', socialUrl: '', googleBusinessUrl: p.liveUrl ? '' : p.googleBusinessUrl, caseStudyUrl: '' }} className="link" />
